@@ -22,4 +22,15 @@
 <link rel="icon" href="{{ base_path }}/images/favicon.ico"/>
 <meta name="theme-color" content="var(--global-bg-color)"/>
 
+<!-- Homepage-only Chinese typography and anchor spacing. -->
+{% if page.permalink == "/" %}
+<style>
+  .page__content, .author__content, .masthead__menu {
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", "PingFang SC", "Microsoft YaHei", sans-serif;
+  }
+  .page__content { line-height: 1.85; }
+  .page__content h2[id] { scroll-margin-top: 5rem; }
+</style>
+{% endif %}
+
 <!-- end custom head snippets -->
